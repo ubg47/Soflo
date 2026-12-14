@@ -13269,7 +13269,6 @@ var unityFramework = (() => {
             SofloAnalyticsSession: _SofloAnalyticsSession,
             SofloHostAllowed: _SofloHostAllowed,
             SofloOpenUrl: _SofloOpenUrl,
-            SofloShowHostLock: _SofloShowHostLock,
             SofloWantsTouch: _SofloWantsTouch,
             __cxa_begin_catch: ___cxa_begin_catch,
             __cxa_end_catch: ___cxa_end_catch,
