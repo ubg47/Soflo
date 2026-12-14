@@ -425,13 +425,19 @@ var unityFramework = (() => {
             return instantiateArrayBuffer(binaryFile, imports)
         }
 
-        function getWasmImports() {
-            var imports = {
-                env: wasmImports,
-                wasi_snapshot_preview1: wasmImports
-            };
-            return imports
-        }
+function getWasmImports() {
+    console.log("SOFLO WASM IMPORT CHECK:");
+    console.log("SofloShowHostLock:", wasmImports.SofloShowHostLock);
+    console.log("Type:", typeof wasmImports.SofloShowHostLock);
+    console.log("Is function:", typeof wasmImports.SofloShowHostLock === "function");
+
+    var imports = {
+        env: wasmImports,
+        wasi_snapshot_preview1: wasmImports
+    };
+
+    return imports;
+}
         async function createWasm() {
             function receiveInstance(instance, module) {
                 wasmExports = instance.exports;
