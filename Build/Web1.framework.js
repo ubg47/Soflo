@@ -3572,12 +3572,19 @@ function getWasmImports() {
                 }
             }
             try {
+                var ownHost = window.location.hostname;
+
+                if (sofloIsAllowedHost(ownHost)) {
+                    return 1;
+                }
+
                 var host = sofloTrustedHost(function() {
                     return window.top.location.hostname
                 }, document.referrer);
-                return sofloIsAllowedHost(host) ? 1 : 0
+
+                return sofloIsAllowedHost(host) ? 1 : 0;
             } catch (e3) {
-                return 0
+                return 0;
             }
         }
 
