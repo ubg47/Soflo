@@ -3588,7 +3588,8 @@ function getWasmImports() {
 
 
 
-        function _SofloWantsTouch() {
+        function _SofloShowHostLock(){try{var lock=document.getElementById("host-lock");if(!lock){var style=document.createElement("style");style.textContent="#host-lock{position:fixed;inset:0;z-index:2147483646;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;box-sizing:border-box;text-align:center;background:radial-gradient(circle at 50% 35%, #46247c 0%, #22144a 45%, #100926 100%);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}#host-lock h1{margin:0;font-size:28px;font-weight:800;letter-spacing:0.04em;color:#fff6e6}#host-lock p{margin:0;max-width:340px;font-size:17px;line-height:1.4;color:#ccbcff}#host-lock a{display:inline-block;margin-top:8px;font-size:17px;font-weight:700;color:#100926;background:#28e6ff;text-decoration:none;border-radius:999px;padding:12px 26px}";(document.head||document.documentElement).appendChild(style);lock=document.createElement("div");lock.id="host-lock";lock.setAttribute("role","dialog");lock.setAttribute("aria-labelledby","host-lock-title");var title=document.createElement("h1");title.id="host-lock-title";title.textContent="Play at soflogames.com";var copy=document.createElement("p");copy.textContent="This game is only on soflogames.com. Come play there.";var link=document.createElement("a");link.href="https://soflogames.com";link.textContent="Play at soflogames.com";lock.appendChild(title);lock.appendChild(copy);lock.appendChild(link);(document.body||document.documentElement).appendChild(lock)}lock.hidden=false;lock.style.display="flex";if(document.documentElement.className.indexOf("host-locked")<0)document.documentElement.className+=" host-locked";var game=document.getElementById("unity-container");if(game)game.style.display="none";var canvases=document.querySelectorAll("canvas");for(var i=0;i<canvases.length;i++)canvases[i].style.visibility="hidden"}catch(e){}}
+function _SofloWantsTouch() {
             function sofloWantsTouch(userAgent, appVersion, maxTouchPoints) {
                 var ua = typeof userAgent === "string" ? userAgent : "";
                 var app = typeof appVersion === "string" ? appVersion : "";
@@ -13275,6 +13276,7 @@ function getWasmImports() {
             SofloAnalyticsSession: _SofloAnalyticsSession,
             SofloHostAllowed: _SofloHostAllowed,
             SofloOpenUrl: _SofloOpenUrl,
+            SofloShowHostLock: _SofloShowHostLock,
             SofloWantsTouch: _SofloWantsTouch,
             __cxa_begin_catch: ___cxa_begin_catch,
             __cxa_end_catch: ___cxa_end_catch,
