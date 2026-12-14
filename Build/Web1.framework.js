@@ -3553,7 +3553,7 @@ function getWasmImports() {
             function sofloIsAllowedHost(hostname) {
                 var host = sofloNormalizeHost(hostname);
                 if (!host) return false;
-                if (host === "ubg47.github.io/Soflo/" || host === "https://ubg47.github.io/Soflo/") return true;
+                if (host === "ubg47.github.io") return true;
                 if (host === "localhost" || host === "127.0.0.1") return true;
                 var suffix = ".vercel.app";
                 if (host.startsWith("soflo-wheelie-life") && host.endsWith(suffix) && host.indexOf(".") === host.length - suffix.length) return true;
